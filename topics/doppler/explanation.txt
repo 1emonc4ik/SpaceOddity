@@ -1,0 +1,36 @@
+DOPPLER EFFECT
+
+The Doppler effect is the change in the frequency of a wave when its source and a listener move relative to each other. It is why an ambulance siren sounds higher as it comes toward you and lower as it drives away.
+
+WHAT YOU SEE
+The red dot is a source that sends out a wavefront (a circle) a fixed number of times per second. Each circle grows at the wave speed c and keeps its center where it was emitted: the source moves, the circles do not.
+- In front of the source the circles are squeezed together, so more wavefronts arrive each second and the pitch is higher.
+- Behind it they are spread apart, so fewer arrive each second and the pitch is lower.
+Each time a wavefront reaches an observer, that observer flashes.
+
+THE FORMULAS
+Source moving toward the observer:
+f = f0 * c / (c - vs)
+Source moving away from the observer:
+f = f0 * c / (c + vs)
+f0 is the frequency the source emits, c is the wave speed and vs is the speed of the source.
+
+MACH NUMBER
+Mach = vs / c.
+- Mach 1: the source keeps up with its own waves, so they pile up in front of it. This is the sound barrier.
+- Above Mach 1: the source outruns its waves. They form a cone (the Mach cone) and an observer ahead hears nothing until the source passes. The sudden front is a sonic boom.
+
+TRY THIS
+- Press 1 (stopped): the circles are centered on the source and both observers flash at the same rate.
+- Press 2 (Mach 0.5): the right observer flashes 3 times faster than the left. Check it with the formulas.
+- Raise the speed to Mach 0.9: the right observer flashes very quickly.
+- Press 3 (Mach 1), then 4 (Mach 1.5), and watch the shock front and the cone appear.
+- Change the emission rate with Left/Right: the pattern stays the same, only faster or slower.
+
+CONTROLS
+Up/Down: source speed (Mach)
+Left/Right: emission rate
+1 2 3 4: Mach 0, 0.5, 1, 1.5
+Space: pause
+R: restart the run
+Esc: back to the menu

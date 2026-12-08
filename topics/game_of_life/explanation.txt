@@ -1,0 +1,39 @@
+CONWAY'S GAME OF LIFE
+
+A "zero-player game" invented by mathematician
+John Conway in 1970. You set up a starting
+pattern, then watch it evolve by itself.
+
+THE WORLD
+A grid of cells. Each cell is alive or dead.
+
+THE RULES (applied to every cell at once)
+- A live cell with 2 or 3 live neighbours
+  survives.
+- A live cell with fewer than 2 or more than 3
+  neighbours dies (loneliness or crowding).
+- A dead cell with exactly 3 live neighbours
+  becomes alive.
+
+WHY IT MATTERS
+Four tiny rules produce surprisingly rich
+behaviour: patterns that stay still, patterns
+that oscillate, and "spaceships" that travel
+across the grid. This is called emergence:
+complex results from simple rules. The game is
+even powerful enough to run any computer
+program (it is Turing complete).
+
+TRY THIS
+- Press G to drop a glider under the mouse and watch it walk.
+- Draw a 3-cell line: it flips back and forth.
+- Draw a 2x2 square: it never changes.
+- Press R for a random start and see what
+  survives.
+- Pause with Space, edit the pattern, resume.
+
+CONTROLS
+Left mouse: draw    Right mouse: erase
+Space: pause   N: one step   G: glider
+R: random   C: clear   Up/Down: speed
+Esc: back to the menu

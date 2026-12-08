@@ -1,0 +1,39 @@
+RC CIRCUIT
+
+An RC circuit is a resistor (R) and a capacitor (C) connected in series. A capacitor stores electric charge, a bit like a small rechargeable battery that fills and empties quickly. The resistor limits how fast the charge can flow in or out.
+
+WHAT YOU SEE
+The yellow dots are moving charges (the current). The capacitor plates change color as it charges: red for positive, blue for negative. The two graphs record the voltage across the capacitor and the current over time.
+
+CHARGING
+The battery is connected. At first the capacitor is empty, so the current is large (V0 / R). As the capacitor fills, its voltage pushes back against the battery, so the current falls towards zero and the voltage levels off at V0.
+V(t) = V0 * (1 - e^(-t/tau))
+
+DISCHARGING
+The battery is bypassed and the capacitor empties through the resistor. The current flows the other way (below zero on the graph) and dies away as the voltage drops.
+V(t) = V0 * e^(-t/tau)
+
+THE TIME CONSTANT
+tau = R x C is the natural speed of the circuit.
+- After 1 tau, a charging capacitor has reached 63% of its final voltage, and a discharging one has lost 63%.
+- After 5 tau the change is about 99% complete.
+The dashed lines on the voltage graph mark 1, 2, 3, 4 and 5 tau after each change.
+
+ENERGY
+A charged capacitor stores the energy E = 1/2 * C * V^2. Doubling the voltage stores four times as much.
+
+TRY THIS
+- Press Space when the capacitor is nearly full to discharge it, then press Space again to charge it once more.
+- Press 1 to 4 to choose a time constant of 0.5, 1, 2 or 5 seconds and compare how fast the curve rises.
+- Double R, then double C instead: the curve slows down the same way, because only the product R x C matters.
+- Change R while it charges: the current jumps at once, but the voltage does not. A capacitor's voltage can never change instantly.
+- Press Enter to empty the capacitor and start again.
+
+CONTROLS
+Space: switch between charging and discharging
+Up/Down: resistance R
+Left/Right: capacitance C
+1 2 3 4: time constant 0.5, 1, 2, 5 seconds
+Enter: empty the capacitor
+P: pause
+Esc: back to the menu

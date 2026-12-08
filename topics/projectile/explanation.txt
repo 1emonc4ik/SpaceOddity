@@ -1,0 +1,19 @@
+PROJECTILE MOTION
+
+An object launched at an angle moves in a parabola. Two independent motions combine:
+
+- Horizontal: constant speed (no force acts sideways).
+- Vertical: gravity pulls it down.
+
+TRY THIS
+- Compare 30 and 60 degrees: same distance!
+- 45 degrees gives the longest range.
+- Double the speed: the range becomes 4x longer.
+- Change gravity: Earth 9.81, Mars 3.72, Jupiter 24.79 m/s^2. On Mars the same throw flies much farther and higher.
+
+CONTROLS
+Up/Down: angle
+Left/Right: speed
+1 / 2 / 3: Earth / Mars / Jupiter gravity
+R: launch again
+Esc: back to the menu

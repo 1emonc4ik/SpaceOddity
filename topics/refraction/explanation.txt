@@ -1,0 +1,35 @@
+REFRACTION OF LIGHT
+
+When light passes from one material into another, it changes direction. This is refraction. It is why a straw looks bent in a glass of water.
+
+WHY IT HAPPENS
+Light travels slower inside materials than in empty space. How much slower is given by the refractive index n:
+- Air: 1.00
+- Water: 1.33
+- Glass: 1.52
+- Diamond: 2.42
+When light enters a material with a higher n (slower), it bends toward the normal, the line perpendicular to the surface. Entering a lower n, it bends away.
+
+SNELL'S LAW
+n1 * sin(angle1) = n2 * sin(angle2)
+The demo shows both sides of this equation. They always match.
+
+TOTAL INTERNAL REFLECTION
+Going from a higher n to a lower n, there is a critical angle. Beyond it, no light escapes: the surface acts like a perfect mirror. This is how optical fibers keep light inside, and why diamonds sparkle.
+
+PARTIAL REFLECTION
+Even when light crosses, a little always bounces off. The steeper the angle, the more reflects. The brightness of the beams shows this.
+
+TRY THIS
+- Air to water at 30 deg: it bends to about 22 deg.
+- Press S to swap (water to air) and increase the angle until the beam disappears: that is the critical angle, 48.8 deg.
+- Compare glass and diamond: diamond bends light much more and traps it at a smaller angle (24.4 deg), so it sparkles.
+- Look at a very steep angle: even plain glass becomes a mirror.
+
+CONTROLS
+Left mouse drag: aim the light
+Left/Right: change the angle by 1 degree
+U: change the upper material
+L: change the lower material
+S: swap the two materials
+Esc: back to the menu
