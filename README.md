@@ -24,8 +24,8 @@ It is written in **C++17** with the **SFML 3** library and was made as the final
 | Projectile motion | Game of Life |
 | ![Refraction](docs/screenshots/refraction.png) | ![Doppler effect](docs/screenshots/doppler.png) |
 | Refraction (total internal reflection) | Doppler effect (Mach 1.5) |
-| ![RC circuit](docs/screenshots/rc_circuit.png) | ![Error message in the menu](docs/screenshots/launcher_error.png) |
-| RC circuit | The menu handling a missing demo |
+| ![RC circuit](docs/screenshots/rc_circuit.png) | ![Main menu](docs/screenshots/main-menu.png) |
+| RC circuit | The menu a.k.a hub |
 
 ## Requirements
 
