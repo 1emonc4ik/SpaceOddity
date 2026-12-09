@@ -16,6 +16,17 @@ It is written in **C++17** with the **SFML 3** library and was made as the final
 | **Doppler effect** | Wavefronts squeezed in front of a moving source and stretched behind it; the Mach cone | Source speed (Mach number), emission rate |
 | **RC circuit** | Charging and discharging of a capacitor, the time constant, live voltage and current graphs | Resistance, capacitance, the switch |
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Projectile motion](docs/screenshots/projectile.png) | ![Game of Life](docs/screenshots/game_of_life.png) |
+| Projectile motion | Game of Life |
+| ![Refraction](docs/screenshots/refraction.png) | ![Doppler effect](docs/screenshots/doppler.png) |
+| Refraction (total internal reflection) | Doppler effect (Mach 1.5) |
+| ![RC circuit](docs/screenshots/rc_circuit.png) | ![Error message in the menu](docs/screenshots/launcher_error.png) |
+| RC circuit | The menu handling a missing demo |
+
 ## Requirements
 
 - A Linux computer with a C++17 compiler (`g++`)
